@@ -1,9 +1,21 @@
 import Header from "./Header";
 import CardPizza from "./CardPizza";
 import pizzaBanner from "../assets/images/banner.jpg";
-import { pizzas } from "../pizzas";
-const Home = () => {
+import { consultarApi } from "../pizzas";
+import { useState, useEffect } from "react";
 
+
+const Home = () => {
+const [info, setInfo] = useState([])
+
+const getData = async () => {
+            const data = await consultarApi();
+            setInfo(data); 
+        };
+
+useEffect(() =>{
+    getData();
+},[])
     return (
         <>
 
@@ -12,7 +24,7 @@ const Home = () => {
 
                 <div className="row g-4"> 
 
-{pizzas.map(el => (
+{info.map(el => (
 
   <div className="col-12 col-md-4" key={el.id}> 
       <CardPizza

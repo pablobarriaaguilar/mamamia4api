@@ -1,4 +1,5 @@
 const CardPizza = ({name, price, ingredients, img, descripcion}) =>{
+  const [info, setInfo] = useState([])
     return (
       <div className="card">
   <img src={img} className="card-img-top" alt={name} />

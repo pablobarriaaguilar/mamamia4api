@@ -7,6 +7,7 @@ import Nav from './components/Nav'
 import Formulario from './components/Formulario'
 import Login from './components/Login'
 import Cart from './components/Cart'
+import Pizza from './components/Pizza'
 import './App.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
 
@@ -24,9 +25,10 @@ function App() {
 {/* <RegisterPage /> */}
 {/* <LoginPage /> */}
 
-<Cart />
+{/*  <Cart /> */}
       <div>
 
+<Pizza />
         <Footer />
       </div>
       
